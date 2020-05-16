@@ -1,6 +1,6 @@
 ## VR Input Plugins
 
-### Unity XR (previously Unity VR)
+### Unity XR (previously UnityVR)
 [Official Docs](https://docs.unity3d.com/Manual/XR.html)
 
 [XR Plug-in Framework](https://docs.unity3d.com/Manual/XRPluginArchitecture.html)
@@ -52,7 +52,7 @@ Used for OpenXR plugin?
 Note: Available via the package manager
 
 
-### Google plugin
+### Google Plugin
 Warning: Deprecated
 
 [Google VR Unity SDK GitHub](https://github.com/googlevr/gvr-unity-sdk)
