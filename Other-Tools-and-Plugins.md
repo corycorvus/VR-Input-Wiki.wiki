@@ -13,10 +13,9 @@
 
 [VR Tunnelling Pro (VRTP)](https://github.com/sigtrapgames/VrTunnellingPro-Unity)
 
-Plug-and-play VR comfort for Unity.
-
 [VRTP Website](http://www.sigtrapgames.com/vrtp/)
 
+Plug-and-play VR comfort for Unity.
 
 ### Unity Super Science
 
