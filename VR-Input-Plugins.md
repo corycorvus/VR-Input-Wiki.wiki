@@ -46,6 +46,7 @@ Used for OpenXR plugin?
 
 [Beta on GitHub](https://github.com/ValveSoftware/steamvr_unity_plugin/tree/UnityXRPlugin)
 
+Note: Uses SteamVR Input or Unity XR Input. The two systems are currently mutually exclusive.
 
 ### Oculus Plugin
 
