@@ -78,3 +78,34 @@ Supports
 * Google Cardboard (Android & iOS)
 * Google Daydream
 
+---
+
+
+## SteamVR Support Chart
+
+|                       | Unity Versions   | Status      | Skeletal Input & Input Binding | Max Tracked Devices | HDRP | Notes   |
+|-----------------------|------------------|-------------|--------------------------------|---------------------|------|---------|
+| Unity XR              | 5.4.6 - 2019.2   | Deprecating | No                             | 16                  | No   | Native  |
+| OpenVR UnityXR Plugin |**2019.3 and newer**| Beta        | No                             | 16                  | **Yes**| v2.6.0b |
+| SteamVR 2.x Plugin    | 5.4.6 - 2019.2   | Deprecating | **Yes**                          | 16                  | No   | v2.5.0  |
+| SteamVR 1.x Plugin    | 5.4.6 - 2019.2   | Legacy      | No                             | **64**                | No   | v1.2.3  |
+
+Note: Unity.XR was previously Unity.VR (before 2017.2)
+
+Note: SteamVR 1.x aka SteamVR Legacy Input
+
+### SteamVR Input FAQ 
+
+Want to use Unity 2019.3 or newer?
+> OpenVR UnityXR Plugin & Unity 2019.3 and newer
+
+Want to use HDRP?
+> OpenVR UnityXR Plugin & Unity 2019.3 and newer
+
+Want to use Skeletal Input or Input Binding?
+> SteamVR 2.x Plugin & Unity 5.4.6 - 2019.2
+
+Want to use more than 16 tracked devices?
+> Not SteamVR 2.x Plugin
+
+---
