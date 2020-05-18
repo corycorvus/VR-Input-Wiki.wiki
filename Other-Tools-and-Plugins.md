@@ -7,6 +7,8 @@
     - [VIVE Foveated Rendering](#vive-foveated-rendering)
     - [VIVE Stereo Rendering Toolkit](#vive-stereo-rendering-toolkit)
     - [Easy Input for Gear VR and Oculus Go](#easy-input-for-gear-vr-and-oculus-go)
+    - [InputVCR](#inputvcr)
+
 
 
 ### VRTP
@@ -46,3 +48,9 @@ Features
 
 ### Easy Input for Gear VR and Oculus Go
 [Asset Store](https://assetstore.unity.com/packages/tools/input-management/easy-input-for-gear-vr-and-oculus-go-88829)
+
+### InputVCR
+[GitHub](https://github.com/EddieCameron/InputVCR)
+
+Record and playback player actions
+
