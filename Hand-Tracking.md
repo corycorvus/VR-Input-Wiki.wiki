@@ -1,6 +1,20 @@
 ## Oculus Hand Tracking
 Note: Supports Oculus Quest
 
+[Documentation](https://developer.oculus.com/documentation/unity/unity-handtracking/?locale=en_US)
+
+[Design Intro](https://developer.oculus.com/design/hands-design-intro/)
+
+[OC6: Hand Tracking Deep Dive](https://www.youtube.com/watch?v=gpQePH-Ffbw)
+
+[Best Practices](https://developer.oculus.com/design/hands-design-bp/)
+
+### Features
+* User Interface Components
+* 
+
+### Applications
+* [Hand Physics Lab](https://sidequestvr.com/app/750/hand-physics-lab)
 
 ## VIVE Hand Tracking
 [SDK Download](https://developer.vive.com/resources/knowledgebase/vive-hand-tracking-sdk/)
