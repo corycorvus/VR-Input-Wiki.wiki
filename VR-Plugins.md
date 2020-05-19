@@ -11,14 +11,18 @@
     - [Google Plugin](#google-plugin)
 
 
+### OpenXR
+[Official Site](https://www.khronos.org/openxr/)
+
+Open standard API for cross-platform VR support.
+Note: Currently in preview for UE4
+Note: Unclear support for Unity, possibly via UnityXR Plugin Framework
+
 ### Unity XR (previously UnityVR)
 [Official Docs](https://docs.unity3d.com/Manual/XR.html)
 
 [XR Plug-in Framework](https://docs.unity3d.com/Manual/XRPluginArchitecture.html)
 
-
-### OpenXR
-[Official Site](https://www.khronos.org/openxr/)
 
 ### SteamVR 2.x plugin
 
