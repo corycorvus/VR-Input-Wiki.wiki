@@ -28,6 +28,8 @@ Note: Supports Oculus Quest
 
 [OVRHand Class Reference](https://developer.oculus.com/reference/unity/v16/class_o_v_r_hand)
 
+[Unofficial UE4 Plugin](https://github.com/rfsheffer/QuestHands)
+
 ### Features
 * Left/Right hand detection
 * Interactions
