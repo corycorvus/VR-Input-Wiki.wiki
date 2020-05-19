@@ -17,7 +17,11 @@ Coming Soon / WIP
 # SteamVR Input Binidng
 
 ## Info
+Requirement: SteamVR 2.x Plugin
+
 Explain Input Bindings, files/location, links, input priority
+
+
 
 ## Create Bindings for Unity
 [SteamVR Unity Tutorial](https://valvesoftware.github.io/steamvr_unity_plugin/tutorials/SteamVR-Input.html)
