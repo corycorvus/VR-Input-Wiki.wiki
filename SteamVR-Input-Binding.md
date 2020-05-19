@@ -25,12 +25,14 @@ todo: add instructions and screenshots from steamvr binding editor
 ## Manually Edit Bindings
 Warning: Be very careful with syntax when manually editing bindings!
 
+Edit bindings .json file (ex: "bindings_vive_controller.json")
+
 ## Manually Add Bindings
 Warning: Be very careful with syntax when manually editing bindings!
 
 * Copy bindings file (ex. "bindings_vive_controller.json")
 * Rename bindings file (ex "bindings_vive_cosmos_controller.json")
-* Edit actions.json (add "controller_type" & "binding_url")
+* Edit Action Manifest "actions.json" (add "controller_type" & "binding_url")
 
 ```json
     {
@@ -39,5 +41,31 @@ Warning: Be very careful with syntax when manually editing bindings!
     },
 ```
 
+[Action Manifest Info](https://github.com/ValveSoftware/openvr/wiki/Action-manifest)
+
+[Example Action Manifest](https://github.com/ValveSoftware/steamvr_unity_plugin/blob/master/Assets/SteamVR/Input/ExampleJSON/actions.json)
+
 * Test bindings
 * Upload builds to stores
+
+## Extra
+
+### controller_type
+
+* vive_controller
+* vive_cosmos_controller
+* oculus_touch
+* knuckles
+* holographic_controller
+
+* vive
+* vive_pro
+* vive_cosmos
+* rift
+* indexhmd
+* holographic_hmd
+
+* vive_tracker_camera
+* 
+
+
