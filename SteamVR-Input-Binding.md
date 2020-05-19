@@ -45,12 +45,14 @@ Warning: Be very careful with syntax when manually editing bindings!
     },
 ```
 
+
+* Test bindings
+* Upload builds to stores
+
 [Action Manifest Info](https://github.com/ValveSoftware/openvr/wiki/Action-manifest)
 
 [Example Action Manifest](https://github.com/ValveSoftware/steamvr_unity_plugin/blob/master/Assets/SteamVR/Input/ExampleJSON/actions.json)
 
-* Test bindings
-* Upload builds to stores
 
 ## Extra
 
@@ -61,14 +63,14 @@ Warning: Be very careful with syntax when manually editing bindings!
 * oculus_touch
 * knuckles
 * holographic_controller
-
+***
 * vive
 * vive_pro
 * vive_cosmos
 * rift
 * indexhmd
 * holographic_hmd
-
+***
 * vive_tracker_camera
 * 
 
