@@ -104,7 +104,7 @@ Features
 
 \+ Uses Data Oriented Tech Stack (DOTS)
 
-\* Multiplayer Support
+\+ Multiplayer Support
 
 \- In Development
 
