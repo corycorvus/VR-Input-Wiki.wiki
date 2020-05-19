@@ -1,5 +1,21 @@
 
+
   - [Unity Sample Code](#unity-sample-code)
+      - [UnityXR Disable VR ](#unityxr-disable-vr-)
+      - [UnityXR Set Tracking Space Type](#unityxr-set-tracking-space-type)
+      - [UnityXR Dropped Frame Count](#unityxr-dropped-frame-count)
+      - [UnityXR GPU Time Last Frame (seconds)](#unityxr-gpu-time-last-frame-seconds)
+      - [UnityXR Disable Tracking](#unityxr-disable-tracking)
+      - [UnityXR Get Resolution Scale](#unityxr-get-resolution-scale)
+      - [UnityXR Set Resolution Scale](#unityxr-set-resolution-scale)
+      - [SteamVR Disable VR](#steamvr-disable-vr)
+      - [SteamVR Set Tracking Space Type](#steamvr-set-tracking-space-type)
+      - [SteamVR Auto Enable VR](#steamvr-auto-enable-vr)
+      - [SteamVR Hide Controllers](#steamvr-hide-controllers)
+      - [SteamVR Disable Tracking](#steamvr-disable-tracking)
+      - [SteamVR Pause Game when Dashboard Visible](#steamvr-pause-game-when-dashboard-visible)
+      - [SteamVR Get Resolution Scale](#steamvr-get-resolution-scale)
+      - [SteamVR Set Resolution Scale](#steamvr-set-resolution-scale)
       - [Haptic Pulse Vibration](#haptic-pulse-vibration)
       - [Detect VR HMD and controller](#detect-vr-hmd-and-controller)
       - [Reset head position](#reset-head-position)
@@ -16,7 +32,91 @@
 
 
 
+
 ## Unity Sample Code
+
+#### UnityXR Disable VR 
+```csharp
+        UnityEngine.XR.XRSettings.enabled = false;
+```
+
+#### UnityXR Set Tracking Space Type
+```csharp
+        UnityEngine.XR.XRDevice.SetTrackingSpaceType(TrackingSpaceType.RoomScale);
+        //UnityEngine.XR.XRDevice.SetTrackingSpaceType(TrackingSpaceType.Stationary);
+```
+
+#### UnityXR Dropped Frame Count
+```csharp
+        int droppedFrameCount;
+        UnityEngine.XR.XRStats.TryGetDroppedFrameCount(out droppedFrameCount);
+```
+
+#### UnityXR GPU Time Last Frame (seconds)
+```csharp
+        float gpuTimeLastFrame;
+        UnityEngine.XR.XRStats.TryGetGPUTimeLastFrame(out gpuTimeLastFrame);
+```
+
+#### UnityXR Disable Tracking
+```csharp
+        //UnityEngine.XR.InputTracking.disablePositionalTracking = true;
+        UnityEngine.XR.XRDevice.DisableAutoXRCameraTracking(Camera.main, true);
+```
+
+#### UnityXR Get Resolution Scale
+```csharp
+        float eyeTextureResolutionScale = UnityEngine.XR.XRSettings.eyeTextureResolutionScale;
+```
+
+#### UnityXR Set Resolution Scale
+```csharp
+        UnityEngine.XR.XRSettings.eyeTextureResolutionScale = 1.0f;
+```
+
+
+
+#### SteamVR Disable VR
+```csharp
+        Valve.VR.SteamVR.enabled = false;
+```
+
+#### SteamVR Set Tracking Space Type
+```csharp
+        var compositor = Valve.VR.OpenVR.Compositor;
+        compositor.SetTrackingSpace(Valve.VR.ETrackingUniverseOrigin.TrackingUniverseStanding);
+        //compositor.SetTrackingSpace(Valve.VR.ETrackingUniverseOrigin.TrackingUniverseSeated);
+```
+
+#### SteamVR Auto Enable VR
+```csharp
+        Valve.VR.SteamVR_Settings.instance.autoEnableVR = true;
+```
+
+#### SteamVR Hide Controllers
+```csharp
+        SteamVR_Utils.Event.Send("hide_render_models", false);
+```
+
+#### SteamVR Disable Tracking
+```csharp
+        Valve.VR.SteamVR_Settings.instance.poseUpdateMode = SteamVR_UpdateModes.Nothing;
+```
+
+#### SteamVR Pause Game when Dashboard Visible
+```csharp
+        Valve.VR.SteamVR_Settings.instance.pauseGameWhenDashboardVisible = true;
+```
+
+#### SteamVR Get Resolution Scale
+```csharp
+        float sceneResolutionScale = Valve.VR.SteamVR_Camera.sceneResolutionScale;
+```
+
+#### SteamVR Set Resolution Scale
+```csharp
+        Valve.VR.SteamVR_Camera.sceneResolutionScale = 1.0f;
+```
 
 #### Haptic Pulse Vibration
 [Link](https://gist.github.com/corycorvus/2b0788719f06fc162a8d5466ba58ac4d)
