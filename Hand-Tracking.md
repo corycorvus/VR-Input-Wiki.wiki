@@ -18,6 +18,11 @@ Note: Supports Oculus Quest
 | VIVE Pro    | VIVE Focus Plus |
 | VIVE Cosmos | Android Phones  |
 
+### Features
+* Left/Right hand detection
+* Gesture recognition
+* Tracking modes for hand positions (restricted by OS/hardware capability)
+
 ### Tracking Modes
 
 2D point:	
