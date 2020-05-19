@@ -57,6 +57,8 @@ Warning: Be very careful with syntax when manually editing bindings!
 
 ### actions.json
 
+Stores possible action inputs and location of supported bindings files.
+
 [Action Manifest Info](https://github.com/ValveSoftware/openvr/wiki/Action-manifest)
 
 [Example Action Manifest](https://github.com/ValveSoftware/steamvr_unity_plugin/blob/master/Assets/SteamVR/Input/ExampleJSON/actions.json)
@@ -64,6 +66,8 @@ Warning: Be very careful with syntax when manually editing bindings!
 
 
 ### controller_type
+
+Types of controller and HMD that can be added to actions.json.
 
 * vive_controller
 * vive_cosmos_controller
@@ -96,6 +100,8 @@ Warning: Be very careful with syntax when manually editing bindings!
 * vive_tracker_right_knee
 ***
 ### binding_url
+Files that contain bindings for each controller and HMD.
+
 * bindings_vive_controller.json
 * bindings_vive_cosmos_controller.json
 * bindings_oculus_touch.json
