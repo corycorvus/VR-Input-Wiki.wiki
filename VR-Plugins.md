@@ -2,7 +2,7 @@
 
   - [VR Plugins](#vr-plugins)
     - [OpenXR](#openxr)
-    - [UnityXR (previously UnityVR)](#unityxr-previously-unityvr)
+    - [UnityXR](#unityxr)
     - [SteamVR 2.x plugin](#steamvr-2x-plugin)
     - [SteamVR 1.x (legacy)](#steamvr-1x-legacy)
     - [OpenVR UnityXR Plugin](#openvr-unityxr-plugin)
