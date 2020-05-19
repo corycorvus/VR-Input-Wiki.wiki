@@ -75,8 +75,16 @@ Warning: Be very careful with syntax when manually editing bindings!
 * vive_tracker_camera
 * vive_tracker_keyboard
 
-* 
-* 
-* 
-* 
+* vive_tracker_handed
+* vive_tracker_chest
+* vive_tracker_waist
+
+* vive_tracker_left_foot
+* vive_tracker_right_foot
+* vive_tracker_left_shoulder
+* vive_tracker_right_shoulder
+* vive_tracker_left_elbow
+* vive_tracker_right_elbow
+* vive_tracker_left_knee
+* vive_tracker_right_knee
 
