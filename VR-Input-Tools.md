@@ -82,6 +82,33 @@ Features
 
 Crossfplatform, Lightweight VR Framework giving you access to some basic features often used in VR, by using the new DOTS Workflow from Unity. A basic multiplayer support is included as well using Photon.
 
+
+Supports
+* VIVE/VIVE Pro
+* VIVE Focus / Focus Plus (No 3D Models for the controllers are provided for now)
+* Windows Mixed Reality
+* Oculus Rift/Rift S
+* Oculus Quest
+* Oculus Go
+* Oculus GearVR
+* VR Simulator (only recommended for debug purposes)
+
+Features
+* VR Simulator
+* UI components
+* Teleportation
+* Flying mode
+* Gaze
+* Inputs Management
+* Multiplayer
+
+\+ Uses Data Oriented Tech Stack (DOTS)
+
+\* Multiplayer Support
+
+\- In Development
+
+
 ### VRTK
 
 [VRTK GitHub](https://github.com/ExtendRealityLtd/VRTK)
