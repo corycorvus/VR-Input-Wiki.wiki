@@ -20,6 +20,7 @@ Explain Input Bindings, files/location, links, input priority
 ## Create Bindings for Unreal
 
 ## Create Custom Bindings
+todo: add instructions and screenshots from steamvr binding editor
 
 ## Manually Edit Bindings
 Warning: Be very careful with syntax when manually editing bindings!
