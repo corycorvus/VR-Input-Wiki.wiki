@@ -1,6 +1,6 @@
 
-
   - [Unity Sample Code](#unity-sample-code)
+      - [Haptic Pulse Vibration](#haptic-pulse-vibration)
       - [Detect VR HMD and controller](#detect-vr-hmd-and-controller)
       - [Reset head position](#reset-head-position)
       - [Detect system button press (SteamVR Overlay) and enable/disable gameobject](#detect-system-button-press-steamvr-overlay-and-enabledisable-gameobject)
@@ -16,8 +16,10 @@
 
 
 
-
 ## Unity Sample Code
+
+#### Haptic Pulse Vibration
+[Link](https://gist.github.com/corycorvus/2b0788719f06fc162a8d5466ba58ac4d)
 
 #### Detect VR HMD and controller
 [Link](https://gist.github.com/corycorvus/5e4f76f24b77eef111c28ebdb32edf36)
