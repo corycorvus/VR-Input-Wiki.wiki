@@ -1,5 +1,7 @@
 ## VR Plugins
 
+Plugins for adding VR support to Unity.
+
   - [VR Plugins](#vr-plugins)
     - [OpenXR](#openxr)
     - [UnityXR](#unityxr)
@@ -14,13 +16,23 @@
 
 
 ### OpenXR
-[Official Site](https://www.khronos.org/openxr/)
 
 Open standard API for cross-platform VR support.
+
 Note: Currently in preview for UE4
+
 Note: Unclear support for Unity, possibly via UnityXR Plugin Framework
 
+[Official Site](https://www.khronos.org/openxr/)
+
 ### UnityXR
+
+Built in native support for VR.
+
+*Note: Unity.XR was previously Unity.VR (before 2017.2)*
+
+Note: As of Unity 2019.3 VR is supported via the "XR Plug-in Framework" and the previous system of native support & plugins was removed.
+
 
 [Official Docs](https://docs.unity3d.com/Manual/XR.html)
 
@@ -33,11 +45,10 @@ Note: Unclear support for Unity, possibly via UnityXR Plugin Framework
 
 [Signup for XR SDK access to create plugins](https://create.unity3d.com/vsp-signup-form)
 
-*Note: Unity.XR was previously Unity.VR (before 2017.2)*
-
-Note: As of Unity 2019.3 VR is supported via the "XR Plug-in Framework" and the previous system of native support & plugins was removed.
 
 ### SteamVR 2.x Plugin
+
+Version 2.X Added support for input binding and skeletal input system.
 
 [SteamVR Unity Plugin GitHub](https://github.com/ValveSoftware/steamvr_unity_plugin)
 
@@ -47,23 +58,22 @@ Note: As of Unity 2019.3 VR is supported via the "XR Plug-in Framework" and the 
 
 [Latest Release Download](https://github.com/ValveSoftware/steamvr_unity_plugin/releases/latest)
 
-Added support for input binding and skeletal input system.
 
 
 ### SteamVR 1.x (legacy)
-
-[SteamVR v1.2.3](https://github.com/ValveSoftware/steamvr_unity_plugin/releases/tag/1.2.3)
 
 Original SteamVR input system for Unity.
 
 Note: Currently used for OpenVR UnityXR plugin
 
+[SteamVR v1.2.3](https://github.com/ValveSoftware/steamvr_unity_plugin/releases/tag/1.2.3)
 
 ### OpenVR UnityXR Plugin
 
+Note: Uses SteamVR Input or Unity XR Input. The two systems are currently mutually exclusive.
+
 [Beta on GitHub](https://github.com/ValveSoftware/steamvr_unity_plugin/tree/UnityXRPlugin)
 
-Note: Uses SteamVR Input or Unity XR Input. The two systems are currently mutually exclusive.
 
 ### Oculus Plugin
 
@@ -74,27 +84,31 @@ Note: Uses SteamVR Input or Unity XR Input. The two systems are currently mutual
 
 ### Oculus UnityXR Plugin
 
-[Oculus XR Plugin](https://docs.unity3d.com/Packages/com.unity.xr.oculus@1.3/manual/index.html)
-
-[Oculus XR Plugin Unity Docs](https://docs.unity3d.com/Manual/com.unity.xr.oculus.html)
-
 Note: Available via the package manager
 
 Note: Oculus XR Plugin is failing some publishing validation tests
 
+[Oculus XR Plugin](https://docs.unity3d.com/Packages/com.unity.xr.oculus@1.3/manual/index.html)
+
+[Oculus XR Plugin Unity Docs](https://docs.unity3d.com/Manual/com.unity.xr.oculus.html)
+
+
+
 ### Google Plugin
 Warning: Deprecated
+
+Unity Versions: 2017.4 - 2019.2
+
+Supports
+* Google Cardboard (Android & iOS)
+* Google Daydream
+
 
 [Google VR Unity SDK GitHub](https://github.com/googlevr/gvr-unity-sdk)
 
 [Google VR Developer Site](https://developers.google.com/cardboard)
 
 
-Note: Unity 2017.4 or newer.
-
-Supports
-* Google Cardboard (Android & iOS)
-* Google Daydream
 
 ---
 
