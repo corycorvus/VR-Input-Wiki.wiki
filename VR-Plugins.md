@@ -115,12 +115,18 @@ Supports
 
 ## SteamVR Support Chart
 
-|                       | Unity Versions   | Status      | Skeletal Input & Input Binding | Max Tracked Devices | HDRP | Notes   |
-|-----------------------|------------------|-------------|--------------------------------|---------------------|------|---------|
-| Unity XR              | 5.4.6 - 2019.2   | Deprecating | No                             | 16                  | No   | Native  |
-| OpenVR UnityXR Plugin |**2019.3 and newer**| Beta        | No                             | 16                  | **Yes**| v2.6.0b |
-| SteamVR 2.x Plugin    | 5.4.6 - 2019.2   | Deprecating | **Yes**                          | 16                  | No   | v2.5.0  |
-| SteamVR 1.x Plugin    | 5.4.6 - 2019.2   | Legacy      | No                             | **64**                | No   | v1.2.3  |
+
+
+|                       | Unity Versions       | Status      | Skeletal Input & Input Binding | Max Tracked Devices | HDRP    | Version   | OpenVR SDK |
+|-----------------------|----------------------|-------------|--------------------------------|---------------------|---------|---------|------------|
+| Unity XR              | 5.4.6 - 2019.2       | Deprecating | No                             | 16                  | No      | Native  |            |
+| OpenVR UnityXR Plugin | **2019.3 and newer** | Beta        | No                             | 16                  | **Yes** | v2.6.0b | v1.11.11   |
+| SteamVR 2.x Plugin    | 5.4.6 - 2019.2       | Deprecating | **Yes**                        | 16                  | No      | v2.5.0  | v1.8.19    |
+| SteamVR 1.x Plugin    | 5.4.6 - 2019.2       | Legacy      | No                             | **64**              | No      | v1.2.3  |            |
+
+
+
+
 
 *Note: Unity.XR was previously Unity.VR (before 2017.2)*
 
