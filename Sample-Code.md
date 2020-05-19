@@ -37,8 +37,21 @@
 
 [Video Tutorial](https://www.youtube.com/playlist?list=PLmc6GPFDyfw83KiqUHZceuThGKoyO4hkt)
 
+#### Subscribe to Action (SteamVR 2.x)
+
+    public void SubscribeToPlayerAction(SteamVR_Action_Boolean action, SteamVR_Action_Boolean.ChangeHandler onAction)
+    {
+        action.AddOnChangeListener(onAction, SteamInputSource); //SteamInputSource can be Left Right or Any
+    }
+
+#### Poll Action (SteamVR 2.x)
+
+
+
 
 ## Unreal Engine Sample Code
+
+
 
 #### VIVE Tracker without HMD in Unreal Engine
 [Link](https://gist.github.com/Adamcbrz/087d5d9393064d2bfe71bb7927a3f1a1)
