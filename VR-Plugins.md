@@ -1,14 +1,16 @@
 ## VR Plugins
 
   - [VR Plugins](#vr-plugins)
-    - [Unity XR (previously UnityVR)](#unity-xr-previously-unityvr)
     - [OpenXR](#openxr)
+    - [Unity XR (previously UnityVR)](#unity-xr-previously-unityvr)
     - [SteamVR 2.x plugin](#steamvr-2x-plugin)
     - [SteamVR 1.x (legacy)](#steamvr-1x-legacy)
     - [OpenVR UnityXR Plugin](#openvr-unityxr-plugin)
     - [Oculus Plugin](#oculus-plugin)
     - [Oculus UnityXR Plugin](#oculus-unityxr-plugin)
     - [Google Plugin](#google-plugin)
+  - [SteamVR Support Chart](#steamvr-support-chart)
+    - [SteamVR Input FAQ ](#steamvr-input-faq-)
 
 
 ### OpenXR
