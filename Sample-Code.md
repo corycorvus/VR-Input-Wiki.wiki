@@ -1,3 +1,5 @@
+
+
   - [Unity Sample Code](#unity-sample-code)
       - [Detect VR HMD and controller](#detect-vr-hmd-and-controller)
       - [Reset head position](#reset-head-position)
@@ -5,7 +7,10 @@
       - [Get VIVE controller trigger full down/click](#get-vive-controller-trigger-full-downclick)
       - [Simple Laser Pointer](#simple-laser-pointer)
       - [Move objects to hand's position](#move-objects-to-hands-position)
+      - [Power off SteamVR device](#power-off-steamvr-device)
       - [VR Player Controller](#vr-player-controller)
+      - [Subscribe to Action (SteamVR 2.x)](#subscribe-to-action-steamvr-2x)
+      - [Poll Action (SteamVR 2.x)](#poll-action-steamvr-2x)
   - [Unreal Engine Sample Code](#unreal-engine-sample-code)
       - [VIVE Tracker without HMD in Unreal Engine](#vive-tracker-without-hmd-in-unreal-engine)
 
@@ -31,6 +36,9 @@
 
 #### Move objects to hand's position
 [Link](https://gist.github.com/PrincipleZ/68afd7d1cb774debeb26e03d0b57a247)
+
+#### Power off SteamVR device
+[Link](https://gist.github.com/corycorvus/2bcfc6c95285200fa9931b10fdf78a22)
 
 #### VR Player Controller
 [Link](https://gist.github.com/mikkopa/3d69cec4e0ddc2fdbea2c67183467c19)
