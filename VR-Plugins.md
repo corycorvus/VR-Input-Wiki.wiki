@@ -30,6 +30,7 @@ Note: Unclear support for Unity, possibly via UnityXR Plugin Framework
 [UnityXR Project Configuration](https://forum.unity.com/threads/improving-project-configuration-for-ar-vr.864457/)
 
 [Forum Thread for new XR framework](https://forum.unity.com/threads/xr-plugins-and-subsystems.693463/)
+
 *Note: Unity.XR was previously Unity.VR (before 2017.2)*
 
 Note: As of Unity 2019.3 VR is supported via the "XR Plug-in Framework" and the previous system of native support & plugins was removed.
