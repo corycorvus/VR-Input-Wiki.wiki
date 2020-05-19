@@ -53,14 +53,17 @@ Warning: Be very careful with syntax when manually editing bindings!
 * Test bindings
 * Upload builds to stores
 
+## Adding new HMD or Controller Support
+
+## Extra
+
+### actions.json
+
 [Action Manifest Info](https://github.com/ValveSoftware/openvr/wiki/Action-manifest)
 
 [Example Action Manifest](https://github.com/ValveSoftware/steamvr_unity_plugin/blob/master/Assets/SteamVR/Input/ExampleJSON/actions.json)
 
 
-## Adding new HMD or Controller Support
-
-## Extra
 
 ### controller_type
 
