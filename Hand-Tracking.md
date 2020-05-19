@@ -64,3 +64,13 @@ Supported on Windows and WaveVR. Returns 21 key points for each detected hand, w
 
 
 
+## Magic Leap Hand Tracking
+
+[Guide](https://developer.magicleap.com/en-us/learn/guides/hand-tracking-key-points-unity)
+
+
+## Leap Motion
+
+[Developer Site](https://developer.leapmotion.com/)
+
+[Unity Documentation](https://developer-archive.leapmotion.com/documentation/v2/unity/unity/Unity_VR.html)
