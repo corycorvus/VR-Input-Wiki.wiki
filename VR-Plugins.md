@@ -1,6 +1,6 @@
-## VR Input Plugins
+## VR Plugins
 
-  - [VR Input Plugins](#vr-input-plugins)
+  - [VR Plugins](#vr-plugins)
     - [Unity XR (previously UnityVR)](#unity-xr-previously-unityvr)
     - [OpenXR](#openxr)
     - [SteamVR 2.x plugin](#steamvr-2x-plugin)
