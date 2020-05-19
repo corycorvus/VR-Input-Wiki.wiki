@@ -36,6 +36,11 @@
 * Sixense Stem
 * etee
 
+### Links and Files
+
+[VIVE Cosmos Get Started Guide 2.4.zip](https://github.com/corycorvus/VR-Input-Wiki/files/4652380/VIVE.Cosmos.Get.Started.Guide.2.4.zip)
+
+
 ### Unity Docs
 
 [Unity OpenVR](https://docs.unity3d.com/2017.4/Documentation/Manual/OpenVRControllers.html)
