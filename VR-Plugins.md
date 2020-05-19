@@ -78,6 +78,7 @@ Note: Uses SteamVR Input or Unity XR Input. The two systems are currently mutual
 
 Note: Available via the package manager
 
+Note: Oculus XR Plugin is failing some publishing validation tests
 
 ### Google Plugin
 Warning: Deprecated
