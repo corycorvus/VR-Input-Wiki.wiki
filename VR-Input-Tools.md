@@ -1,10 +1,29 @@
 ## VR Input Tools
 
   - [VR Input Tools](#vr-input-tools)
+    - [XR Interaction Toolkit](#xr-interaction-toolkit)
     - [VIVE Input Utility (VIU)](#vive-input-utility-viu)
     - [VRTK](#vrtk)
     - [NewtonVR](#newtonvr)
     - [SimpleVR](#simplevr)
+
+
+### XR Interaction Toolkit
+
+[Documentation](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@0.9/manual/index.html)
+
+[GitHub Examples](https://github.com/Unity-Technologies/XR-Interaction-Toolkit-Examples)
+
+Note: Available via Unity Package Manager
+
+Features
+* Cross-platform XR controller input
+* Basic object hover, select and grab
+* Haptic feedback through XR controllers
+* Visual feedback (tint/line rendering) to indicate possible and active interactions
+* Basic canvas UI interaction with XR controllers
+* A VR camera rig for handling stationary and room-scale VR experiences
+
 
 ### VIVE Input Utility (VIU)
 
