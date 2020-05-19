@@ -3,7 +3,7 @@
   - [VR Plugins](#vr-plugins)
     - [OpenXR](#openxr)
     - [UnityXR](#unityxr)
-    - [SteamVR 2.x plugin](#steamvr-2x-plugin)
+    - [SteamVR 2.x Plugin](#steamvr-2x-plugin)
     - [SteamVR 1.x (legacy)](#steamvr-1x-legacy)
     - [OpenVR UnityXR Plugin](#openvr-unityxr-plugin)
     - [Oculus Plugin](#oculus-plugin)
@@ -33,7 +33,7 @@ Note: Unclear support for Unity, possibly via UnityXR Plugin Framework
 
 Note: As of Unity 2019.3 VR is supported via the "XR Plug-in Framework" and the previous system of native support & plugins was removed.
 
-### SteamVR 2.x plugin
+### SteamVR 2.x Plugin
 
 [SteamVR Unity Plugin GitHub](https://github.com/ValveSoftware/steamvr_unity_plugin)
 
