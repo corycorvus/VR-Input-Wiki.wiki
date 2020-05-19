@@ -3,9 +3,11 @@
   - [VR Input Tools](#vr-input-tools)
     - [XR Interaction Toolkit](#xr-interaction-toolkit)
     - [VIVE Input Utility (VIU)](#vive-input-utility-viu)
+    - [Virtual Reality DOTS Framework (VRDF)](#virtual-reality-dots-framework-vrdf)
     - [VRTK](#vrtk)
     - [NewtonVR](#newtonvr)
     - [SimpleVR](#simplevr)
+
 
 
 ### XR Interaction Toolkit
@@ -66,6 +68,14 @@ Features
 + Active support
 - Some bugs
 
+### Virtual Reality DOTS Framework (VRDF)
+
+[GitHub](https://github.com/Jamy4000/VRDF)
+
+[Wiki](https://github.com/Jamy4000/VRDF/wiki)
+
+
+Crossfplatform, Lightweight VR Framework giving you access to some basic features often used in VR, by using the new DOTS Workflow from Unity. A basic multiplayer support is included as well using Photon.
 
 ### VRTK
 
