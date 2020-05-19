@@ -18,9 +18,10 @@ Coming Soon / WIP
 Explain Input Bindings, files/location, links, input priority
 
 ## Create Bindings for Unity
-[SteamVR Tutorial](https://valvesoftware.github.io/steamvr_unity_plugin/tutorials/SteamVR-Input.html)
+[SteamVR Unity Tutorial](https://valvesoftware.github.io/steamvr_unity_plugin/tutorials/SteamVR-Input.html)
 
 ## Create Bindings for Unreal
+[SteamVR Unreal Quickstart](https://github.com/ValveSoftware/steamvr_unreal_plugin/wiki/Quickstart)
 
 ## Create Custom Bindings
 todo: add instructions and screenshots from steamvr binding editor
