@@ -54,6 +54,8 @@ Warning: Be very careful with syntax when manually editing bindings!
 [Example Action Manifest](https://github.com/ValveSoftware/steamvr_unity_plugin/blob/master/Assets/SteamVR/Input/ExampleJSON/actions.json)
 
 
+## Adding new HMD or Controller Support
+
 ## Extra
 
 ### controller_type
@@ -87,4 +89,19 @@ Warning: Be very careful with syntax when manually editing bindings!
 * vive_tracker_right_elbow
 * vive_tracker_left_knee
 * vive_tracker_right_knee
-
+***
+### binding_url
+* bindings_vive_controller.json
+* bindings_vive_cosmos_controller.json
+* bindings_oculus_touch.json
+* bindings_knuckles.json
+* bindings_holographic_controller.json
+***
+* binding_vive.json
+* binding_vive_cosmos.json
+* binding_index_hmd.json
+* binding_vive_pro.json
+* binding_rift.json
+* binding_holographic_hmd.json
+* binding_vive_tracker_camera.json
+***
