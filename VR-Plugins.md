@@ -39,7 +39,7 @@ Added support for input binding and skeletal input system.
 
 Original SteamVR input system for Unity.
 
-Used for OpenXR plugin?
+Note: Currently used for OpenVR UnityXR plugin
 
 
 ### OpenVR UnityXR Plugin
