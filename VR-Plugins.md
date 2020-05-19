@@ -2,7 +2,7 @@
 
   - [VR Plugins](#vr-plugins)
     - [OpenXR](#openxr)
-    - [Unity XR (previously UnityVR)](#unity-xr-previously-unityvr)
+    - [UnityXR (previously UnityVR)](#unityxr-previously-unityvr)
     - [SteamVR 2.x plugin](#steamvr-2x-plugin)
     - [SteamVR 1.x (legacy)](#steamvr-1x-legacy)
     - [OpenVR UnityXR Plugin](#openvr-unityxr-plugin)
@@ -20,7 +20,7 @@ Open standard API for cross-platform VR support.
 Note: Currently in preview for UE4
 Note: Unclear support for Unity, possibly via UnityXR Plugin Framework
 
-### Unity XR (previously UnityVR)
+### UnityXR (previously UnityVR)
 [Official Docs](https://docs.unity3d.com/Manual/XR.html)
 
 [XR Plug-in Framework](https://docs.unity3d.com/Manual/XRPluginArchitecture.html)
