@@ -8,6 +8,8 @@
     - [VIVE Stereo Rendering Toolkit](#vive-stereo-rendering-toolkit)
     - [Easy Input for Gear VR and Oculus Go](#easy-input-for-gear-vr-and-oculus-go)
     - [InputVCR](#inputvcr)
+    - [Unity Input System (New)](#unity-input-system-new)
+
 
 
 
@@ -53,4 +55,9 @@ Features
 [GitHub](https://github.com/EddieCameron/InputVCR)
 
 Record and playback player actions
+
+### Unity Input System (New)
+
+[Documentation](https://docs.unity3d.com/Packages/com.unity.inputsystem@1.0/manual/index.html)
+
 
