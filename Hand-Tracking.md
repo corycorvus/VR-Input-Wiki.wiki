@@ -9,12 +9,21 @@ Note: Supports Oculus Quest
 
 [Best Practices](https://developer.oculus.com/design/hands-design-bp/)
 
+[OVRHand Class Reference](https://developer.oculus.com/reference/unity/v16/class_o_v_r_hand)
+
 ### Features
-* User Interface Components
-* 
+* Left/Right hand detection
+* Interactions
+* User Interface components
+* Pinch detection
 
 ### Applications
 * [Hand Physics Lab](https://sidequestvr.com/app/750/hand-physics-lab)
+* Waltz of the Wizard
+* Elixir
+* The Curious Tale of the Stolen Pets
+* Gloomy Eyes
+* The Line
 
 ## VIVE Hand Tracking
 [SDK Download](https://developer.vive.com/resources/knowledgebase/vive-hand-tracking-sdk/)
