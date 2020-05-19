@@ -71,7 +71,12 @@ Warning: Be very careful with syntax when manually editing bindings!
 * indexhmd
 * holographic_hmd
 ***
+* vive_tracker
 * vive_tracker_camera
-* 
+* vive_tracker_keyboard
 
+* 
+* 
+* 
+* 
 
