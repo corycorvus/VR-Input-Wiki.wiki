@@ -7,6 +7,9 @@ Coming Soon / WIP
   - [Create Custom Bindings](#create-custom-bindings)
   - [Manually Edit Bindings](#manually-edit-bindings)
   - [Manually Add Bindings](#manually-add-bindings)
+  - [Extra](#extra)
+    - [controller_type](#controller_type)
+
 
 
 # SteamVR Input Binidng
