@@ -61,12 +61,17 @@ Features
 * Controller role binding system (supports multiple tracked devices)
 
 
-+ Supports many platforms
-+ Balance of lightweight & features
-+ Recently updated and maintained
-+ Accepts code contributions
-+ Active support
-- Some bugs
+\+ Supports many platforms
+
+\+ Balance of lightweight & features
+
+\+ Recently updated and maintained
+
+\+ Accepts code contributions
+
+\+ Active support
+
+\- Some bugs
 
 ### Virtual Reality DOTS Framework (VRDF)
 
@@ -114,13 +119,19 @@ Features
 * Interacting with Unity3d UI elements with pointers or real world collisions
 * Drag and drop Unity3d UI elements around canvases and into special drop zones
 
-+ Oculus & SteamVR support
-+ Many features
-- Not frequently updated
-- Doesn't accept code contributions
-- Complicated setup
-- Buggy
-- Incomplete features
+\+ Oculus & SteamVR support
+
+\+ Many features
+
+\- Not frequently updated
+
+\- Doesn't accept code contributions
+
+\- Complicated setup
+
+\- Buggy
+
+\- Incomplete features
 
 
 
@@ -133,16 +144,18 @@ Features
 [NewtonVR Documentation](https://newtonvr.readme.io/)
 
 Features
-• Velocity based item movement
-• Collision sound framework
-• World space UI interaction
-• Editor player/playspace representation
-• Unity 5.4.2 and 5.5 compatible
+* Velocity based item movement
+* Collision sound framework
+* World space UI interaction
+* Editor player/playspace representation
+* Unity 5.4.2 and 5.5 compatible
 
 
-+ Oculus & SteamVR support
-+ Documentation
-- No updates (3 years)
+\+ Oculus & SteamVR support
+
+\+ Documentation
+
+\- No updates (3 years)
 
 
 ### SimpleVR
@@ -158,6 +171,8 @@ Features
 * Object Manipulation
 * Management of walls and obstructions
 
-+ Lightweight
-- Not frequently updated.
-- Doesn't support Oculus and mobile VR platforms.
+\+ Lightweight
+
+\- Not frequently updated.
+
+\- Doesn't support Oculus and mobile VR platforms.
