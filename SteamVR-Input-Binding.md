@@ -1,6 +1,5 @@
 Coming Soon / WIP
 
-
 - [SteamVR Input Binidng](#steamvr-input-binidng)
   - [Info](#info)
   - [Create Bindings for Unity](#create-bindings-for-unity)
@@ -10,10 +9,9 @@ Coming Soon / WIP
   - [Manually Add Bindings](#manually-add-bindings)
   - [Adding new HMD or Controller Support](#adding-new-hmd-or-controller-support)
   - [Extra](#extra)
+    - [actions.json](#actionsjson)
     - [controller_type](#controller_type)
     - [binding_url](#binding_url)
-
-
 
 
 # SteamVR Input Binidng
