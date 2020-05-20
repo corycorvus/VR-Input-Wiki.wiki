@@ -98,3 +98,7 @@ Supported on Windows and WaveVR. Returns 21 key points for each detected hand, w
 [Unity Documentation](https://developer-archive.leapmotion.com/documentation/v2/unity/unity/Unity_VR.html)
 
 [App Gallery](https://gallery.leapmotion.com/)
+
+## Hololens
+
+[Mixed Reality Toolkit Hand Tracking](https://microsoft.github.io/MixedRealityToolkit-Unity/Documentation/Input/HandTracking.html)
