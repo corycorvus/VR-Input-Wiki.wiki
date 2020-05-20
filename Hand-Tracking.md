@@ -46,6 +46,10 @@ Note: Supports Oculus Quest
 * Gloomy Eyes
 * The Line
 
+### Guides
+
+[Hand Tracking Gesture Detection Tutorial](https://www.youtube.com/watch?v=lBzwUKQ3tbw)
+
 ## VIVE Hand Tracking
 [SDK Download](https://developer.vive.com/resources/knowledgebase/vive-hand-tracking-sdk/)
 
