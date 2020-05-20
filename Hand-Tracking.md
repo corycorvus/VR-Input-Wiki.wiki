@@ -5,16 +5,21 @@ Note: It is called "Hand Tracking" NOT "Finger Tracking" 🙂
 
 # Hand Tracking ✋
 
-- [Hand Tracking](#hand-tracking)
+
+
+- [Hand Tracking ✋](#hand-tracking-)
   - [Oculus Hand Tracking](#oculus-hand-tracking)
     - [Features](#features)
     - [Applications](#applications)
+    - [Guides](#guides)
   - [VIVE Hand Tracking](#vive-hand-tracking)
     - [VR Support](#vr-support)
     - [Features](#features-1)
     - [Tracking Modes](#tracking-modes)
   - [Magic Leap Hand Tracking](#magic-leap-hand-tracking)
-  - [Leap Motion](#leap-motion)
+  - [Leap Motion Hand Tracking](#leap-motion-hand-tracking)
+  - [Hololens](#hololens)
+
 
 
 ## Oculus Hand Tracking
