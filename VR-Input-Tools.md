@@ -81,7 +81,7 @@ Features
 
 ### XRTK
 
-The Official Mixed Reality Framework for Unity
+Mixed Reality Framework for Unity
 
 [GitHub](https://github.com/XRTK/XRTK-Core)
 
