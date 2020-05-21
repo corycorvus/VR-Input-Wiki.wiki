@@ -90,9 +90,15 @@ The Official Mixed Reality Framework for Unity
 [Documentation](https://xrtk.io/README.html)
 
 Supports
-
+* VIVE/VIVE Pro
+* VIVE Cosmos
+* Oculus Rift/Rift S
+* Oculus Quest
+* Windows Mixed Reality
+* Magic Leap
 
 Features
+
 
 
 
