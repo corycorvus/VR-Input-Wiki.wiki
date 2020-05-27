@@ -55,6 +55,9 @@ Note: Supports Oculus Quest
 
 [Hand Tracking Gesture Detection Tutorial](https://www.youtube.com/watch?v=lBzwUKQ3tbw)
 
+[Hand Tracking in The Curious Tale of the Stolen Pets](https://medium.com/@kristoffer.benjaminsson/hand-tracking-in-the-curious-tale-of-the-stolen-pets-d7d27231f2d1)
+
+
 ## VIVE Hand Tracking
 [SDK Download](https://developer.vive.com/resources/knowledgebase/vive-hand-tracking-sdk/)
 
