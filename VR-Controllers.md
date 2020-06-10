@@ -2,7 +2,7 @@
 
 
   - [VR Controllers](#vr-controllers)
-    - [Main](#main)
+    - [PC](#pc)
     - [Mobile](#mobile)
     - [AR](#ar)
     - [Gamepad](#gamepad)
@@ -12,7 +12,7 @@
     - [Input Mappings](#input-mappings)
 
 
-### Main
+### PC
 * VIVE Controller (wands)
 * VIVE Cosmos Controller
 * Oculus Touch
